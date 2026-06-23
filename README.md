@@ -42,9 +42,3 @@ Designed and deployed as an exhibit-ready prototype for a Computer Engineering c
 ### Prerequisites
 Ensure you have a downward-facing webcam and projector setup securely mounted above a flat projection surface.
 
-### Installation
-1. Clone this repository:
-```bash
-   git clone [https://github.com/yourusername/AUTOTIC-XO.git](https://github.com/yourusername/AUTOTIC-XO.git)
-   cd AUTOTIC-XO
-
