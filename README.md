@@ -40,5 +40,11 @@ Designed and deployed as an exhibit-ready prototype for a Computer Engineering c
 ## Getting Started
 
 ### Prerequisites
-Ensure you have a downward-facing webcam and projector setup securely mounted above a flat projection surface.
+* Ensure you have a downward-facing 4k webcam and projector setup securely mounted above a flat projection surface.
+* Ensure to have MS Visual Studio Code installed in your device.
 
+
+## AUTHORS
+
+* **CADALIN, HENRY ALBERT A.** - University of Cebu Main
+* **CARAS, LEEXER GEIAN R.** - University of Cebu Main
