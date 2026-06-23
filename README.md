@@ -50,7 +50,7 @@ pip install opencv-python pygame numpy mediapipe
 
 ## File
 Get it here:
-[AUTOTIC-XO 1.0] (https://github.com/Hexon-Prime/autotic-xo_capstone/releases/tag/v1.0)
+[AUTOTIC-XO 1.0](https://github.com/Hexon-Prime/autotic-xo_capstone/releases/tag/v1.0)
 
 ## AUTHORS
 
