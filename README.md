@@ -43,6 +43,14 @@ Designed and deployed as an exhibit-ready prototype for a Computer Engineering c
 * Ensure you have a downward-facing 4k webcam and projector setup securely mounted above a flat projection surface.
 * Ensure to have MS Visual Studio Code installed in your device.
 
+### Install this in your VS CODE
+```bash
+pip install opencv-python pygame numpy mediapipe
+```
+
+## File
+Get it here:
+[AUTOTIC-XO 1.0] (https://github.com/Hexon-Prime/autotic-xo_capstone/releases/tag/v1.0)
 
 ## AUTHORS
 
